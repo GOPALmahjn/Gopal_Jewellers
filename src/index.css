@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-gold-light: #FAD02E;
+  --color-gold: #D4AF37;
+  --color-gold-dark: #996515;
+  --color-gold-premium: #FFD700;
+  --color-luxury-black: #050505;
+  --color-luxury-dark: #121212;
+  --color-luxury-gray: #1A1A1A;
+
+  --font-serif: "Playfair Display", serif;
+  --font-sans: "Inter", sans-serif;
+
+  --background-image-glass-gradient: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.05));
+}
+
+
+:root {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-luxury-black text-white font-sans overflow-x-hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  @apply font-serif;
+}
+
+@utility glass {
+  @apply bg-white/10 backdrop-blur-md border border-white/20;
+}
+
+@utility glass-gold {
+  @apply bg-gold/10 backdrop-blur-md border border-gold/20;
+}
+
+
+.text-gold-gradient {
+  @apply bg-gradient-to-r from-gold-light via-gold to-gold-dark bg-clip-text text-transparent;
+}
+
+.btn-premium {
+  @apply px-8 py-3 rounded-full font-semibold transition-all duration-300 active:scale-95;
+}
+
+
+
+.btn-primary {
+  @apply px-8 py-3 rounded-full font-semibold transition-all duration-300 active:scale-95 bg-gold text-luxury-black hover:bg-gold-premium hover:shadow-[0_0_20px_rgba(212,175,55,0.5)];
+}
+
+
+.btn-secondary {
+  @apply px-8 py-3 rounded-full font-semibold transition-all duration-300 active:scale-95 border-2 border-gold text-gold hover:bg-gold hover:text-luxury-black;
+}
+
+
+.nav-link {
+  @apply text-gray-300 hover:text-gold transition-colors duration-300;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-luxury-black;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-gold/30 rounded-full hover:bg-gold/50 transition-colors;
+}
+
+/* Hero Particles Simulation (Simple CSS for now) */
+@keyframes float {
+  0% { transform: translateY(0) translateX(0); }
+  50% { transform: translateY(-20px) translateX(10px); }
+  100% { transform: translateY(0) translateX(0); }
+}
+
+.particle {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  background: #D4AF37;
+  border-radius: 50%;
+  pointer-events: none;
+  opacity: 0.5;
+}

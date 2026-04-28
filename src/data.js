@@ -1,26 +1,32 @@
+import goldCat from '/assets/gold-cat.png';
+import silverCat from '/assets/silver-cat.png';
+import artificialCat from '/assets/artificial-cat.png';
+import bridalCat from '/assets/bridal-cat.png';
+import prod1 from '/assets/prod1.png';
+
 export const categories = [
   {
     id: 'gold',
     name: 'Gold Jewellery',
-    image: '/assets/gold-cat.png',
+    image: goldCat,
     description: 'Timeless elegance in 22k and 24k gold.'
   },
   {
     id: 'silver',
     name: 'Silver Jewellery',
-    image: '/assets/silver-cat.png',
+    image: silverCat,
     description: 'Modern designs crafted in pure sterling silver.'
   },
   {
     id: 'artificial',
     name: 'Artificial Jewellery',
-    image: '/assets/artificial-cat.png',
+    image: artificialCat,
     description: 'Stunning fashion pieces for every style.'
   },
   {
     id: 'bridal',
     name: 'Bridal Collection',
-    image: '/assets/bridal-cat.png',
+    image: bridalCat,
     description: 'Exquisite bridal sets for your special day.'
   }
 ];
@@ -31,7 +37,7 @@ export const products = [
     name: 'Royal Heritage Gold Necklace',
     category: 'Gold',
     price: 125000,
-    image: '/assets/prod1.png',
+    image: prod1,
     description: 'A masterpiece of craftsmanship, this heritage necklace features intricate filigree work.'
   },
   {
@@ -39,7 +45,7 @@ export const products = [
     name: 'Diamond Solitaire Silver Ring',
     category: 'Silver',
     price: 45000,
-    image: '/assets/silver-cat.png',
+    image: prod1,
     description: 'Elegant sterling silver ring featuring a brilliant-cut certified diamond.'
   },
   {
@@ -47,7 +53,7 @@ export const products = [
     name: 'Emerald Green Bridal Set',
     category: 'Bridal',
     price: 250000,
-    image: '/assets/bridal-cat.png',
+    image: prod1,
     description: 'Complete bridal set with Choker, Earrings, and Maang Tikka.'
   },
   {
@@ -55,7 +61,7 @@ export const products = [
     name: 'Modern Artifice Earring Set',
     category: 'Artificial',
     price: 2500,
-    image: '/assets/artificial-cat.png',
+    image: prod1,
     description: 'Contemporary design with vibrant stones for a modern look.'
   },
   {
@@ -63,7 +69,7 @@ export const products = [
     name: 'Temple Style Gold Bangle',
     category: 'Gold',
     price: 85000,
-    image: '/assets/gold-cat.png',
+    image: prod1,
     description: 'Traditional temple jewellery design in pure gold.'
   },
   {
@@ -71,7 +77,7 @@ export const products = [
     name: 'Moonlight Silver Anklets',
     category: 'Silver',
     price: 5500,
-    image: 'https://images.unsplash.com/photo-1601121141461-9d6647bca1ed?q=80&w=800',
+    image: prod1,
     description: 'Delicate silver anklets with a moonlight shimmer.'
   }
 ];

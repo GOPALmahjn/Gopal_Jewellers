@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { Award, ShieldCheck, Zap } from 'lucide-react';
+import aboutImage from '/assets/bridal-cat.png';
 
 const About = () => {
   return (
@@ -15,7 +16,7 @@ const About = () => {
           >
             <div className="aspect-square rounded-3xl overflow-hidden border-8 border-luxury-gray">
               <img
-                src="/assets/bridal-cat.png"
+                src={aboutImage}
                 alt="About Gopal Jeweller"
                 className="w-full h-full object-cover"
               />

@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { MessageCircle, ArrowRight } from 'lucide-react';
+import heroBg from '/assets/hero-bg.png';
 
 const Hero = () => {
   return (
@@ -14,7 +15,7 @@ const Hero = () => {
           className="w-full h-full"
         >
           <img
-            src="/assets/hero-bg.png"
+            src={heroBg}
             alt="Jewellery Background"
             className="w-full h-full object-cover opacity-40"
           />
